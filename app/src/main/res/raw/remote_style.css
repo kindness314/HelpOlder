@@ -1,0 +1,9 @@
+body { margin: 0; color: #1c1c1e; background: #f2f2f7; font: 19px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", system-ui, sans-serif; }
+main { max-width: 72rem; margin: 1.25rem auto; padding: 1.5rem; background: #ffffff; border: 1px solid #e5e5ea; border-radius: 20px; text-align: center; }
+h1 { font-size: 1.75rem; font-weight: 700; margin: 0 0 .6rem; letter-spacing: -0.02em; }
+p { color: #6e6e73; margin: .5rem 0 1rem; }
+button { min-height: 52px; padding: .6rem 1.4rem; font: 600 18px inherit; border: none; border-radius: 14px; color: #ffffff; background: #007aff; cursor: pointer; }
+button:active { background: #0062cc; }
+img { display: block; width: auto; height: auto; max-width: 100%; max-height: 76vh; margin: .8rem auto 0; border-radius: 14px; border: 1px solid #e5e5ea; user-select: none; touch-action: pan-y; }
+img.control { touch-action: none; cursor: crosshair; }
+[hidden] { display: none !important; }

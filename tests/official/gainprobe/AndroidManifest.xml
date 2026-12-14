@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.helpolder.qa.gaintrial">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <application>
+        <receiver android:name=".Trial" android:exported="true" android:permission="android.permission.DUMP"/>
+    </application>
+</manifest>
